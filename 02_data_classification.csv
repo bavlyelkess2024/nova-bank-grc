@@ -1,0 +1,5 @@
+﻿Level,Definition,Examples,Handling Rules,Encryption,Retention
+Public,No harm if disclosed,"Marketing site, press releases",No restrictions,Not required,As needed
+Internal,Minor harm if disclosed,"Policies, internal memos, org charts",Internal use only,In transit (TLS),3 years
+Confidential,Significant harm if disclosed,"Contracts, logs, source code, HR records","Need-to-know, access logged",In transit + at rest (AES-256),7 years
+Restricted,Severe regulatory/financial harm,"Customer PII, card data (PAN), keys, KYC files","Strict RBAC, MFA, DLP, no removable media","In transit + at rest + field-level, keys in HSM",10 years / per regulation

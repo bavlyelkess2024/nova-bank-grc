@@ -1,0 +1,16 @@
+﻿Risk ID,Inherent Score,Treatment Option,ISO 27001:2022 Control,Action,Owner,Due Date,Status,Target Residual Score
+R-01,20,Mitigate,A.8.28 Secure coding; A.8.26,"Deploy WAF, parameterized queries, SAST/DAST in CI",CISO,2027-02-28,Planned,8
+R-02,16,Mitigate,A.8.26; A.8.20,"API gateway rate limiting, app attestation, cert pinning",Digital Channels Lead,2027-03-31,Planned,8
+R-03,20,Mitigate,A.8.5 Secure authentication,"Mandatory MFA, device binding, bot detection",Digital Channels Lead,2027-01-31,Planned,8
+R-04,15,Mitigate,A.8.7; A.8.22; A.8.8,"Network segmentation, EDR, patch SLA, immutable backups",Head of IT,2027-04-30,Planned,6
+R-05,15,Transfer + Mitigate,A.8.20; A.5.30,"Anti-DDoS provider, fraud engine, cyber insurance",Payments Manager,2027-03-15,Planned,6
+R-06,10,Mitigate,A.8.24 Cryptography,"Dual control, key ceremony procedures, annual audit",Security Lead,2027-02-15,Planned,4
+R-07,12,Mitigate,A.8.2 Privileged access,"Deploy PAM, reduce domain admins, tiered admin model",IT Operations,2027-03-31,Planned,6
+R-08,15,Mitigate,A.8.13 Backup,"Monthly restore tests, offline copy, monitoring",IT Operations,2027-01-31,Planned,6
+R-09,12,Mitigate,A.5.19-5.22 Suppliers,"Vendor assessment, SLA, right-to-audit clause",Compliance Officer,2027-02-28,Planned,6
+R-10,12,Mitigate,A.8.1; A.8.24,"Enforce full-disk encryption, MDM remote wipe",IT Operations,2027-01-31,Planned,4
+R-11,15,Mitigate,A.6.3 Awareness,"Quarterly phishing simulation, email filtering, DMARC",CISO,2027-02-28,Planned,9
+R-12,12,Mitigate,A.8.4; A.8.9,"Secret scanning, vault integration, key rotation",Engineering Lead,2027-02-15,Planned,6
+R-13,9,Mitigate,A.8.15 Logging,"Extend retention to 12 months, WORM storage",SOC Lead,2027-03-31,Planned,4
+R-14,10,Mitigate,A.5.29; A.5.30,"Full DR drill twice a year, runbooks",COO,2027-05-31,Planned,5
+R-15,4,Accept,A.8.8,Monitor and patch in regular cycle; risk accepted by owner,Marketing Lead,2027-06-30,Accepted,4

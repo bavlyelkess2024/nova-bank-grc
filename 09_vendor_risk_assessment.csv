@@ -1,0 +1,8 @@
+﻿Vendor,Service,Data Access,Business Criticality (1-5),Governance,Access Control,Encryption,Incident Mgmt,BCP/DR,Compliance Certs,"Avg Score (1-5, higher=better)",Vendor Risk
+Cloud Hosting Provider,IaaS hosting,Restricted,5,4,4,4,3,4,4,3.8,Medium
+KYC/AML SaaS Provider,Customer screening,Restricted,4,3,2,3,2,3,3,2.7,High
+Card Processor,Card authorization,Restricted,5,4,4,5,4,4,4,4.2,Low
+SMS/OTP Gateway,OTP delivery,Confidential,4,3,3,3,3,2,3,2.8,High
+Customer CRM SaaS,Support tickets,Confidential,3,3,3,3,4,3,3,3.2,Medium
+HR SaaS,Payroll & HR data,Confidential,3,4,3,4,3,3,4,3.5,Medium
+Managed SOC Provider,24x7 monitoring,Confidential,4,4,4,4,4,4,4,4.0,Low

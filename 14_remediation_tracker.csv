@@ -1,0 +1,18 @@
+﻿ID,Linked Risk,Action,Control,Priority,Owner,Due Date,Status,% Complete
+REM-01,R-01,"Deploy WAF, parameterized queries, SAST/DAST in CI",A.8.28 Secure coding,Critical,CISO,2027-02-28,Not started,0
+REM-02,R-03,"Mandatory MFA, device binding, bot detection",A.8.5 Secure authentication,Critical,Digital Channels Lead,2027-01-31,Not started,0
+REM-03,R-02,"API gateway rate limiting, app attestation, cert pinning",A.8.26,High,Digital Channels Lead,2027-03-31,Not started,0
+REM-04,R-04,"Network segmentation, EDR, patch SLA, immutable backups",A.8.7,High,Head of IT,2027-04-30,Not started,0
+REM-05,R-05,"Anti-DDoS provider, fraud engine, cyber insurance",A.8.20,High,Payments Manager,2027-03-15,Not started,0
+REM-06,R-08,"Monthly restore tests, offline copy, monitoring",A.8.13 Backup,High,IT Operations,2027-01-31,Not started,0
+REM-07,R-11,"Quarterly phishing simulation, email filtering, DMARC",A.6.3 Awareness,High,CISO,2027-02-28,Not started,0
+REM-08,R-07,"Deploy PAM, reduce domain admins, tiered admin model",A.8.2 Privileged access,High,IT Operations,2027-03-31,Not started,0
+REM-09,R-09,"Vendor assessment, SLA, right-to-audit clause",A.5.19-5.22 Suppliers,High,Compliance Officer,2027-02-28,Not started,0
+REM-10,R-10,"Enforce full-disk encryption, MDM remote wipe",A.8.1,High,IT Operations,2027-01-31,Not started,0
+REM-11,R-12,"Secret scanning, vault integration, key rotation",A.8.4,High,Engineering Lead,2027-02-15,Not started,0
+REM-12,R-06,"Dual control, key ceremony procedures, annual audit",A.8.24 Cryptography,High,Security Lead,2027-02-15,Not started,0
+REM-13,R-14,"Full DR drill twice a year, runbooks",A.5.29,High,COO,2027-05-31,Not started,0
+REM-14,R-13,"Extend retention to 12 months, WORM storage",A.8.15 Logging,Medium,SOC Lead,2027-03-31,Not started,0
+REM-15,R-09 (gap),Supplier relationships: No formal vendor assessment process,A.5.19,High,CISO,2027-04-30,Not started,0
+REM-16,R-11 (gap),"Awareness, education and training: No structured training programme",A.6.3,High,CISO,2027-04-30,Not started,0
+REM-17,R-07 (gap),Privileged access rights: No PAM solution,A.8.2,High,CISO,2027-04-30,Not started,0

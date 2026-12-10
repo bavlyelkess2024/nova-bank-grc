@@ -1,0 +1,21 @@
+﻿Control (Annex A 2022),Title,Status,Finding,Maturity (0-2),Gap Priority
+A.5.1,Policies for information security,Implemented,"Policies approved, annual review pending",2,-
+A.5.9,Inventory of information and assets,Partial,Register exists; no automated discovery,1,Medium
+A.5.15,Access control,Partial,Quarterly reviews not yet performed,1,Medium
+A.5.19,Supplier relationships,Not implemented,No formal vendor assessment process,0,High
+A.5.24,Incident management planning,Partial,Playbooks incomplete; no tabletop exercise,1,Medium
+A.5.30,ICT readiness for business continuity,Partial,DR drill not performed end-to-end,1,Medium
+A.5.34,Privacy and PII protection,Implemented,"DPO appointed, RoPA maintained",2,-
+A.6.3,"Awareness, education and training",Not implemented,No structured training programme,0,High
+A.7.2,Physical entry,Implemented,Badge access and CCTV at DC,2,-
+A.8.1,User endpoint devices,Partial,Encryption not enforced on all laptops,1,Medium
+A.8.2,Privileged access rights,Not implemented,No PAM solution,0,High
+A.8.5,Secure authentication,Partial,MFA not mandatory for all customers,1,Medium
+A.8.7,Protection against malware,Implemented,EDR deployed on 95% endpoints,2,-
+A.8.8,Management of technical vulnerabilities,Partial,Patch SLA not enforced on legacy,1,Medium
+A.8.13,Information backup,Partial,Restore tests not regular,1,Medium
+A.8.15,Logging,Partial,Retention only 6 months,1,Medium
+A.8.16,Monitoring activities,Implemented,SIEM with 24x7 managed SOC,2,-
+A.8.20,Network security,Partial,Segmentation incomplete,1,Medium
+A.8.24,Use of cryptography,Implemented,HSM-based key management,2,-
+A.8.28,Secure coding,Partial,SAST not in all pipelines,1,Medium

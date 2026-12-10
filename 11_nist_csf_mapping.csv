@@ -1,0 +1,17 @@
+﻿CSF 2.0 Category,Function,Description,ISO 27001 Controls,Project Artifact,Status
+GV.OC,Govern,Organizational Context,"A.5.1, A.5.31","Policies, Risk Register",Partial
+GV.RM,Govern,Risk Management Strategy,A.5.1,"Risk Matrix, risk appetite",Implemented
+GV.SC,Govern,Supply Chain Risk Mgmt,A.5.19-5.22,Vendor Risk Assessment,Not implemented
+ID.AM,Identify,Asset Management,A.5.9,Asset Register,Partial
+ID.RA,Identify,Risk Assessment,"A.5.7, A.8.8","Risk Register, Gap Assessment",Implemented
+PR.AA,Protect,Identity & Access Control,"A.5.15-5.18, A.8.5",Access Control Policy,Partial
+PR.AT,Protect,Awareness & Training,A.6.3,Training programme (gap),Not implemented
+PR.DS,Protect,Data Security,"A.5.12, A.8.24",Data Classification,Implemented
+PR.PS,Protect,Platform Security,"A.8.7, A.8.9, A.8.28",Remediation Tracker,Partial
+PR.IR,Protect,Infrastructure Resilience,"A.8.13, A.8.20",Backup Policy,Partial
+DE.CM,Detect,Continuous Monitoring,"A.8.15, A.8.16","SIEM, logging",Implemented
+DE.AE,Detect,Adverse Event Analysis,A.5.25,SOC playbooks,Partial
+RS.MA,Respond,Incident Management,"A.5.24, A.5.26",Incident Response Policy,Partial
+RS.CO,Respond,Incident Communication,"A.5.26, A.5.5",IR Policy section 3.5,Partial
+RC.RP,Recover,Recovery Plan Execution,"A.5.29, A.5.30","Backup Policy, DR drills",Partial
+RC.CO,Recover,Recovery Communication,A.5.26,IR Policy,Partial

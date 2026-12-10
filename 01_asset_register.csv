@@ -1,0 +1,21 @@
+﻿Asset ID,Asset,Type,Owner,Location,Classification,Criticality (1-5)
+A-01,Core Banking System,Application,Head of IT,Primary DC,Restricted,5
+A-02,Mobile Banking App,Application,Digital Channels Lead,Cloud,Confidential,5
+A-03,Internet Banking Portal,Application,Digital Channels Lead,Cloud,Confidential,5
+A-04,Customer Database (PII),Data,DPO,Primary DC,Restricted,5
+A-05,Card Management System (CDE),Application,Cards Manager,Primary DC,Restricted,5
+A-06,Payment Switch / Gateway,Application,Payments Manager,Primary DC,Restricted,5
+A-07,Core Firewalls & Network,Network,Network Lead,Primary DC,Confidential,4
+A-08,Active Directory,Infrastructure,IT Operations,Primary DC,Confidential,4
+A-09,Hardware Security Module (HSM),Hardware,Security Lead,Primary DC,Restricted,5
+A-10,SIEM Platform,Application,SOC Lead,Cloud,Confidential,4
+A-11,Backup Vault,Infrastructure,IT Operations,DR Site,Confidential,4
+A-12,Employee Laptops,Endpoint,IT Operations,Offices,Internal,3
+A-13,HR System,SaaS,HR Director,Cloud,Confidential,3
+A-14,Email Platform,SaaS,IT Operations,Cloud,Internal,3
+A-15,KYC/AML Platform,SaaS,Compliance Officer,Cloud,Restricted,4
+A-16,Public Website,Application,Marketing Lead,Cloud,Public,2
+A-17,Source Code Repositories,Data,Engineering Lead,Cloud,Confidential,4
+A-18,Audit & Security Logs,Data,SOC Lead,Cloud,Confidential,4
+A-19,DR Site,Facility,COO,Secondary DC,Confidential,4
+A-20,Customer Support CRM,SaaS,Head of Support,Cloud,Confidential,3

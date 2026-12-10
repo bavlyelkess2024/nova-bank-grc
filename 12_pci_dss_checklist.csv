@@ -1,0 +1,13 @@
+﻿Requirement,Title,Key Checks (PCI DSS v4.0.1),Status,Evidence Ref,Owner
+1,Install and maintain network security controls,Firewall rules reviewed every 6 months; CDE segmented,Partial,EV-01,Security Lead
+2,Apply secure configurations,Hardening baselines (CIS); vendor defaults removed,Implemented,EV-02,Security Lead
+3,Protect stored account data,PAN truncated/encrypted; no SAD after authorization,Implemented,EV-03,Security Lead
+4,Protect data in transit,TLS 1.2+ on all public/open networks,Implemented,EV-04,Security Lead
+5,Protect from malicious software,Anti-malware/EDR on all in-scope systems,Implemented,EV-05,Security Lead
+6,Develop secure systems and software,"Patching, SAST/DAST, WAF for public web apps",Partial,EV-06,Security Lead
+7,Restrict access by business need to know,"Role-based access, quarterly review",Partial,EV-07,Security Lead
+8,Identify users and authenticate access,"MFA for all CDE access, unique IDs",Partial,EV-08,Security Lead
+9,Restrict physical access,"Badge, CCTV, visitor log, media destruction",Implemented,EV-09,Security Lead
+10,Log and monitor all access,Logs retained 12 months (3 months immediately available),Partial,EV-10,Security Lead
+11,Test security regularly,"Quarterly ASV scans, annual pentest, FIM",Partial,EV-11,Security Lead
+12,Support security with policies and programs,"Policies, awareness training, vendor management, IR plan",Not implemented,EV-12,Security Lead

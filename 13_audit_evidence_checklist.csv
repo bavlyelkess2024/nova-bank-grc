@@ -1,0 +1,15 @@
+﻿Control,Evidence Required,Source,Owner,Frequency,Status
+A.5.1,Approved policy set with sign-off,Document repository,CISO,Annual,Available
+A.5.9,Asset register export,Asset system,IT Ops,Quarterly,Available
+A.5.15,Access review sign-offs,IAM tool,Asset owners,Quarterly,Missing
+A.5.19,Vendor assessments and contracts,Procurement,Compliance,Annual,Missing
+A.5.24,IR playbooks and tabletop report,IR repository,CISO,Annual,In progress
+A.6.3,Training attendance and phishing results,LMS,HR,Quarterly,Missing
+A.8.2,"PAM session logs, admin list",PAM / AD,IT Ops,Monthly,Missing
+A.8.8,Vulnerability scan reports and patch metrics,Scanner,Security Lead,Monthly,Available
+A.8.13,Backup logs and restore test records,Backup console,IT Ops,Monthly,In progress
+A.8.15,Log retention config screenshots,SIEM,SOC Lead,Quarterly,Available
+A.8.24,"Key management procedures, HSM audit log",HSM,Security Lead,Annual,Available
+PCI 11.3,ASV scan and pentest reports,Third party,Security Lead,Quarterly,Available
+PCI 12.10,IR plan test records,IR repository,CISO,Annual,In progress
+A.5.30,DR drill report,BCP repository,COO,Semi-annual,Missing

@@ -1,0 +1,16 @@
+﻿Risk ID,Asset ID,Threat,Vulnerability,Likelihood (1-5),Impact (1-5),Score,Level,Risk Owner
+R-01,A-04,SQL injection leading to customer data breach,Insufficient input validation / WAF tuning,4,5,20,Critical,CISO
+R-02,A-02,API abuse and app reverse engineering,"Weak API rate limiting, no app attestation",4,4,16,High,Digital Channels Lead
+R-03,A-03,Credential stuffing / account takeover,Weak MFA enforcement for some users,5,4,20,Critical,Digital Channels Lead
+R-04,A-01,Ransomware encrypting core banking,"Flat network, delayed patching",3,5,15,High,Head of IT
+R-05,A-06,DDoS or fraud against payment switch,Limited anti-DDoS capacity,3,5,15,High,Payments Manager
+R-06,A-09,HSM key compromise or mismanagement,Incomplete dual-control procedures,2,5,10,High,Security Lead
+R-07,A-08,Privilege escalation in Active Directory,"Excess domain admins, no PAM",3,4,12,High,IT Operations
+R-08,A-11,Backups corrupted or unrecoverable,Restore tests not performed regularly,3,5,15,High,IT Operations
+R-09,A-15,Third-party KYC/AML SaaS breach or outage,No formal vendor assessment/SLA,3,4,12,High,Compliance Officer
+R-10,A-12,Lost or stolen laptop with data,Disk encryption not enforced everywhere,4,3,12,High,IT Operations
+R-11,A-14,Phishing leading to credential theft,Limited awareness training,5,3,15,High,CISO
+R-12,A-17,Secrets leaked in code repositories,No secret scanning,3,4,12,High,Engineering Lead
+R-13,A-18,Insufficient log retention hinders investigations,Retention below 12 months,3,3,9,Medium,SOC Lead
+R-14,A-19,DR failover fails during disaster,DR plan not tested end-to-end,2,5,10,High,COO
+R-15,A-16,Website defacement,Outdated CMS plugins,2,2,4,Low,Marketing Lead
